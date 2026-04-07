@@ -1,0 +1,27 @@
+[project]
+name = "nlp"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "beautifulsoup4>=4.14.3",
+    "cinemagoer>=2023.5.1",
+    "faiss-cpu>=1.13.2",
+    "gradio>=6.11.0",
+    "ipykernel>=7.2.0",
+    "jupyter>=1.1.1",
+    "jupyter-client>=8.8.0",
+    "jupyter-console>=6.6.3",
+    "matplotlib>=3.10.8",
+    "nbformat>=5.10.4",
+    "numpy>=2.4.4",
+    "openai>=2.30.0",
+    "pandas>=3.0.2",
+    "pymoviedb>=0.1.2",
+    "python-dotenv>=1.2.2",
+    "requests>=2.33.1",
+    "seaborn>=0.13.2",
+    "sentence-transformers>=5.3.0",
+    "tqdm>=4.67.3",
+]
