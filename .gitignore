@@ -8,14 +8,12 @@ wheels/
 
 # Virtual environments
 .venv
-
-# Secrets (CRITICAL)
+# API keys
 .env
 
 # Old exploratory notebooks
 EMB.IPYNB
 sc2.ipynb
 test/
-assignment.txt
 moviemate.db
-roadmap.md
+
