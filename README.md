@@ -13,7 +13,7 @@ This project implements a conversational AI system that helps users explore movi
 - **Evaluation & Reflection:** Metric overview and comprehensive reflection on project limitations and future enhancements
 
 ## File Structure
-- `MovieMate_Assignment_Final.ipynb`: The main, assignment-submission-ready Jupyter Notebook. Contains the full data pipeline, chatbot code, and evaluation.
+- `MovieMate_Assignment_Final.ipynb`: The main, Jupyter Notebook. Contains the full data pipeline, chatbot code, and evaluation.
 - `movies.db`: SQLite database filled with movie metadata.
 - `emb.faiss` & `emb_index_meta.json`: Pre-computed FAISS vector index and metadata maps.
 
